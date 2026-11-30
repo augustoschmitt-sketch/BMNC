@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul">#0D6EFD</color>
+    <color name="azul_escuro">#0B5ED7</color>
+    <color name="verde">#198754</color>
+    <color name="vermelho">#DC3545</color>
+    <color name="cinza">#6C757D</color>
+    <color name="texto">#212529</color>
+    <color name="fundo">#F4F6FA</color>
+</resources>
